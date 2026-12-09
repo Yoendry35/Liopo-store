@@ -1,0 +1,14 @@
+COMO OBTENER EL APK DE LIOPO STORE (sin instalar nada en tu PC)
+
+1. Crea una cuenta gratis en https://github.com (si no tienes).
+2. Arriba a la derecha toca "+" > "New repository". Nombre: liopo-store. Dejalo en Private. Toca "Create repository".
+3. Toca "uploading an existing file". Descomprime este ZIP y arrastra TODO su contenido
+   (la carpeta www, la carpeta .github, package.json, capacitor.config.json). Toca "Commit changes".
+   Si .github no se sube con el arrastre, usa "Add file" > "Create new file", escribe
+   .github/workflows/apk.yml y pega el contenido de ese archivo.
+4. Ve a la pestana "Actions". Espera 5 a 8 minutos a que "Construir APK" tenga un check verde
+   (si no arranca solo: Construir APK > "Run workflow").
+5. Entra a esa ejecucion, baja hasta "Artifacts" y descarga "liopo-store-apk". Descomprime: ahi esta app-debug.apk.
+6. Pasalo al telefono Android, abrelo y acepta "instalar apps de origen desconocido".
+
+Los datos se guardan en el telefono. Haz copias desde Ajustes > Copia de seguridad.
